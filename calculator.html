@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="./style.css">
+      <title>Calculator | Eduardo Tormis</title>
+</head>
+<body>
+
+      <main class="calculator">
+
+            <!-- Input -->
+            <input type="text" class="input" placeholder="0" readonly>
+
+            <!-- Buttons -->
+             <section class="buttons">
+
+                  <button class="clear-btn" onclick="calculate('C')">C</button>
+                  <button class="operator" onclick="calculate('±')">±</button>
+                  <button class="operator" onclick="calculate('*')">x</button>
+                  <button class="delete-btn" onclick="calculate('⌦')">⌦</button>
+
+                  <button onclick="calculate('7')">7</button>
+                  <button onclick="calculate('8')">8</button>
+                  <button onclick="calculate('9')">9</button>
+                  <button class="operator" onclick="calculate('/')">/</button>
+
+                  <button onclick="calculate('4')">4</button>
+                  <button onclick="calculate('5')">5</button>
+                  <button onclick="calculate('6')">6</button>
+                  <button class="operator" onclick="calculate('-')">-</button>
+
+                  <button onclick="calculate('1')">1</button>
+                  <button onclick="calculate('2')">2</button>
+                  <button onclick="calculate('3')">3</button>
+                  <button class="operator" onclick="calculate('+')">+</button>
+
+                  <button class="operator" onclick="calculate('%')">%</button>
+                  <button onclick="calculate('0')">0</button>
+                  <button class="operator" onclick="calculate('.')">.</button>
+                  <button class="equal-btn" onclick="calculate('=')">=</button>
+
+             </section>
+
+      </main>
+
+      <script src="./script.js"></script>
+</body>
+</html>

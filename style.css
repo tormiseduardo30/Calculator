@@ -1,0 +1,120 @@
+*{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+}
+:root{
+
+      /* Colors */
+      --color-bg: #121212;
+      --color-calculator: #1e1e1e;
+      --color-buttons: #333333;
+      --color-buttons-hover: #454545;
+      --color-input: #292929;
+      --color-equal: #16a34a;
+      --color-equal-hover: #15803d;
+      --color-delete: #525252;
+      --color-delete-hover: #737373;
+      --color-clear: #d92525;
+      --color-clear-hover: #b91c1c;
+      --color-operator: #f59e0b;
+      --color-operator-hover: #d97706;
+
+      /* Radius */
+      --radius-main: 10px;
+
+      /* Text color */
+      --color-text: #ffffff;
+}
+body{
+      font-family: 'Poppins', sans-serif;
+      background: var(--color-bg);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+}
+
+/* Calculator */
+.calculator{
+      background: var(--color-calculator);
+      padding: 10px;
+      box-shadow: 0 0 10px white;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 250px;
+}
+
+/* Input */
+.input{
+      padding: 25px;
+      background: var(--color-input);
+      border: none;
+      font-size: 2rem;
+      color: var(--color-text);
+      text-align: right;
+}
+.input::placeholder{
+      color: var(--color-text)
+}
+
+/* Buttons */
+.buttons{
+      display: grid;
+      grid-template-columns: repeat(4, 50px);
+      gap: 10px;
+}
+.buttons button{
+      height: 55px;
+      background: var(--color-buttons);
+      color: var(--color-text);
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s ease,
+                  transform 0.2s ease;
+}
+.buttons button:active{
+      transform: scale(0.95);
+}
+.buttons button:hover{
+      background: var(--color-buttons-hover);
+}
+
+/* Clear button */
+.buttons button.clear-btn{
+      background: var(--color-clear);
+}
+.buttons button.clear-btn:hover{
+      background: var(--color-clear-hover);
+}
+
+/* Delete Button */
+.buttons button.delete-btn{
+      background: var(--color-delete);
+}
+.buttons button.delete-btn:hover{
+      background: var(--color-delete-hover);
+}
+
+/* Equal Button */
+.buttons button.equal-btn{
+      background: var(--color-equal);
+}
+.buttons button.equal-btn:hover{
+      background: var(--color-equal-hover);
+}
+
+/* Operator */
+.buttons button.operator{
+      background: var(--color-operator);
+}
+.buttons button.operator:hover{
+      background: var(--color-operator-hover);
+}
+
+/* Keyboard Support */
+.buttons button:focus-visible, input:focus-visible{
+      outline: 3px solid white;
+      outline-offset: 3px;
+}
