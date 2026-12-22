@@ -54,6 +54,7 @@ body{
       font-size: 2rem;
       color: var(--color-text);
       text-align: right;
+      border-radius: var(--radius-main);
 }
 .input::placeholder{
       color: var(--color-text)
@@ -70,6 +71,7 @@ body{
       background: var(--color-buttons);
       color: var(--color-text);
       border: none;
+      border-radius: var(--radius-main);
       cursor: pointer;
       transition: background 0.2s ease,
                   transform 0.2s ease;
